@@ -1,0 +1,9 @@
+<h5>Student Directory</h5>
+<ul class="list-group">
+    @for (student of students; track student.id) {
+        <li class="list-group-item d-flex justify-content-between">
+            <span>{{ student.name }} ({{ student.course }})</span>
+            <strong>{{ student.marks }} Marks</strong>
+        </li>
+    }
+</ul>

@@ -1,0 +1,12 @@
+<p class="fs-5">
+    <strong>Full Name:</strong> {{ fullName }}<br/>
+    <strong>Abbreviated Name:</strong> {{ fullName | abbrev }}<br/>
+</p>
+<ul class="list-group mt-3">
+    @for (person of names; track person) {
+        <li class="list-group-item d-flex justify-content-between">
+            <span>{{ person }}</span>
+            <strong>{{ person | abbrev }}</strong>
+        </li>
+    }
+</ul>

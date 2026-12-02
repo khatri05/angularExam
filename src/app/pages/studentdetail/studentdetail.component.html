@@ -1,0 +1,16 @@
+@if (student) {
+    <div class="car shadow-sm">
+        <div class="card-body">
+            <h4 class="card-title mb-3">Student Details (ID: {{ student.id }})</h4>
+            <p class="mb-2"><strong>Name:</strong> {{ student.name }}</p>
+            <p class="mb-2"><strong>Course: </strong> {{ student.course }}</p>
+            <p class="mb-2"><strong>Marks:</strong> {{ student.marks }}</p>
+            <a routerLink="/question19" btn btn-secondary btn-sm>Back to Student Links</a>
+        </div>
+    </div>
+} @else {
+    <div class="alert alert-warning">
+        No Student found with ID <strong>{{ StudentId }}</strong>
+    </div>
+    <a routerLink="/question19" class="btn btn-secondary btn-sm">Back to Student Links</a>
+}

@@ -1,0 +1,11 @@
+<label for="courseSelect">Select a Course:</label>
+<select id="courseSelect" [(ngModel)]="selectedCourse">
+  <option value="" disabled>-- Choose a Course --</option>
+  @for (course of courseList; track course) {
+    <option [value]="course">{{ course}}</option>
+  }
+</select>
+
+@if (selectedCourse) {
+    <p>Selected Course: <strong>{{ selectedCourse }}</strong></p>
+}

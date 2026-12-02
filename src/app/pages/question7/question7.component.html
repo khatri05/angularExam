@@ -1,0 +1,7 @@
+<div class="row g-4">
+    @for (item of students; track item.name) {
+        <div class="col-md-4">
+            <app-childquestion7 [student]="item"></app-childquestion7>
+        </div>
+    }
+</div>

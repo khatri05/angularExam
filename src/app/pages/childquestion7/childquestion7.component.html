@@ -1,0 +1,12 @@
+<div class="card h-100 shadow-sm">
+    <img [src]="student.photo"
+         class="card-img-top"
+         style="height: 200px;"
+         [alt]="student.name"
+    />
+    <div class="card-body">
+        <h5 class="card-title mb-2">{{ student.name }}</h5>
+        <p class="card-text text-muted mb-1"><strong>Course:</strong> {{ student.course }}</p>
+        <p class="card-text mb-0"><strong>Marks:</strong> {{ student.marks }}</p>
+    </div>
+</div>

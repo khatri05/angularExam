@@ -1,0 +1,18 @@
+<div class="mb-3">
+    <div class="form-check">
+        <input id="toggleStudents" type="checkbox" class="form-check-input" [(ngModel)]="showList" />
+        <label for="toggleStudents" class="form-check-label">Show Students</label>
+    </div>
+</div>
+
+<div *ngIf="showList; else hiddenMessage">
+    <ul class="list-group">
+        <li *ngFor="let student of students; let i = index" class="list-group-item">
+            {{ i + 1 }}. {{ student.name }} - <strong>{{ student.course }}</strong>
+        </li>
+    </ul>
+</div>
+
+<ng-template #hiddenMessage>
+    <p class="text-muted fst-italic">Student list is hidden. Check the box above to view it.</p>
+</ng-template>

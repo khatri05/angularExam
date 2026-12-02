@@ -1,0 +1,11 @@
+<h5 class="mb-3">Select a Student to View Details</h5>
+<div class="list-group">
+    @for (student of students; track student.id) {
+        <a 
+            [routerLink]="['/student', student.id]"
+            class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+            <span><strong>#{{ student.id }}</strong> - {{ student.name }}</span>
+            <span class="badge bg-primary rounded-pill">View Details</span>    
+        </a>
+    }
+</div>

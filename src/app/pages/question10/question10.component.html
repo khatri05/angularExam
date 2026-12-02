@@ -1,0 +1,27 @@
+<div class="row g-4">
+    <div class="col-md-6">
+        <h5 class="mb-3">Edit Profile</h5>
+        <div class="mb-3">
+            <label for="userName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="userName" name="name" [(ngModel)]="user.name">
+        </div>
+        <div class="mb-3">
+            <label for="userAddress" class="form-label">Address</label>
+            <textarea name="address" id="userAddress" class="form-control" [(ngModel)]="user.address"></textarea>
+        </div>
+        <div class="mb-3">
+            <label for="userPhone" class="form-label">Phone</label>
+            <input type="tel" class="form-control" id="userPhone" name="phone" [(ngModel)]="user.phone">
+        </div>
+    </div>
+    <div class="col-md-6">
+        <h5 class="mb-3">Live Profile Preview</h5>
+        <div class="card bg-light-border-0">
+            <div class="card-body">
+                <p class="mb-2"><strong>Name:</strong> {{ user.name }} </p>
+                <p class="mb-2"><strong>Address:</strong> {{ user.address }} </p>
+                <p class="mb-2"><strong>Phone:</strong> {{ user.phone }} </p>
+            </div>
+        </div>
+    </div>
+</div>

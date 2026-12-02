@@ -1,0 +1,9 @@
+.pass-mark {
+    color: #198754;
+    font-weight: 600;
+}
+
+.fail-mark {
+    color: #dc3545;
+    font-weight: 600;
+}
